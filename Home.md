@@ -21,8 +21,8 @@ This modpack is built upon [Custom BattleRoyale Complete](https://github.com/XCo
 ## Modpack Usage Tutorial
 
 The basic usage is the same as the [Modpack Usage Tutorial](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki#Modpack-Usage-Tutorial)
-- [Edit worldgen configuration](https://github.com/XColorful/Openworld-Battleroyale/wiki/Edit-worldgen-configuration)
+- [Edit worldgen configuration](https://github.com/XColorful/Openworld-Battleroyale/wiki/Edit-worldgen-configuration#English)
 
 ## Modpack Introduction
-The basic introduction is the same as the [Modpack Introduction](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki#Modpack-Introduction).
-- [Openworld terrain](https://github.com/XColorful/Openworld-Battleroyale/wiki/Openworld-introduction)
+The basic introduction is the same as the [Modpack Introduction](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki#Modpack-Introduction#English).
+- [Openworld terrain](https://github.com/XColorful/Openworld-Battleroyale/wiki/Openworld-introduction#English)
